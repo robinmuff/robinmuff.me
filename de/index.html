@@ -2,161 +2,196 @@
 <html lang="de">
 
 <head>
-  <!-- Required meta tags -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Robin Muff, Software Engineer C#/.NET aus der Region Luzern.">
+  <meta name="theme-color" content="#1f6f7a">
+  <title>Robin Muff – Software Engineer C#/.NET</title>
 
-  <!-- Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- CSS -->
   <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/image/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/image/apple-touch-icon.png">
 
-  <link rel="shortcut icon" href="../assets/image/project-robinmuff.me.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Robin Muff – Software Engineer C#/.NET">
+  <meta property="og:description" content="Robin Muff, Software Engineer C#/.NET aus der Region Luzern.">
+  <meta property="og:url" content="https://robinmuff.me/de">
+  <meta property="og:image" content="https://robinmuff.me/assets/image/og-image.png">
+  <meta property="og:locale" content="de_CH">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="alternate" hreflang="en" href="https://robinmuff.me/" />
   <link rel="alternate" hreflang="de" href="https://robinmuff.me/de" />
   <link rel="alternate" hreflang="x-default" href="https://robinmuff.me/" />
-
-  <title>Über Robin Muff</title>
 </head>
 
 <body>
-  <nav id="navbar" class="navbar"><a href="#"></a></nav>
-
-  <div class="loading-text">0%</div>
-
-  <div class="container">
-    <!--=============== NAVIGATION MENU ===============-->
-
-    <div class="menu">
-      <a href="#welcome-section" class="menu-icon fas fa-home"></a>
-      <a href="#about" class="menu-icon fas fa-user"></a>
-      <a href="#projects" class="menu-icon fas fa-code"></a>
-      <a href="#experience" class="menu-icon fas fa-briefcase"></a>
-      <a href="#contact" class="menu-icon fas fa-envelope"></a>
-    </div>
-
-    <!--=============== MAIN "WINDOW" ===============-->
-
-    <div class="portfolio">
-      <!--=============== HEADER SECTION ===============-->
-
-      <section class="header">
-        <img class="header-img"
-          src="../assets/image/Me.jpg"
-          alt="" />
-        <h1 class="robinmuff-name">Robin Muff</h1>
-        <h2 class="robinmuff-description" data-i18n="header.description">Arbeite im Backend</h2>
-        <div class="socials robinmuff-socials">
-          <a href='https://github.com/robinmuff' target='_blank' class='fab fa-github'></a>
-          <a href='https://www.linkedin.com/in/robin-muff/' target='_blank' class='fab fa-linkedin-in'></a>
-          <a href='mailto:robin.muff@bluewin.ch' target='_blank' class='fa-regular fa-envelope'></a>
-        </div>
+  <!--=============== NAVBAR ===============-->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand"><span class="brand-mark">RM</span><span>Robin Muff</span></a>
+      <nav class="nav" id="nav">
+        <a href="#about">Über mich</a>
+        <a href="#experience">Erfahrung</a>
+        <a href="#skills">Kenntnisse</a>
+        <a href="#contact">Kontakt</a>
         <div class="lang-toggle">
-          <a href="/" class="lang-option" data-lang="en">EN</a>
-          <span class="lang-separator"> / </span>
-          <a href="/de" class="lang-option active" data-lang="de">DE</a>
+          <a href="/" data-lang="en">EN</a>
+          <a href="/de" data-lang="de" class="active">DE</a>
         </div>
-        <a href="../assets/pdf/cv.pdf" class="cta robinmuff-download-cv" data-i18n="header.downloadCv" download>Lebenslauf herunterladen</a>
-      </section>
-
-      <!--=============== CONTENT SECTION ===============-->
-
-      <div class="content">
-        <!--=============== HOME ===============-->
-
-        <section class="content-card home" id="welcome-section">
-          <h1 class="robinmuff-home-title" data-i18n="home.title">Willkommen</h1>
-          <h3 class="robinmuff-home-text" data-i18n="home.text">Erkunde meine Seite und lerne mich als Softwareentwickler kennen</h3>
-        </section>
-
-        <!--=============== ABOUT ME ===============-->
-
-        <section class="content-card about" id="about">
-          <h1 class="robinmuff-about-title" data-i18n="about.title">Über mich</h1>
-          <div class="about-item about-me robinmuff-about-texts">
-            <p data-i18n="about.paragraph1">Ich bin ein 22-jähriger Softwareentwickler aus der Schweiz. Ich habe eine Lehre als Informatiker absolviert und arbeite derzeit als Softwareentwickler. Während meiner Lehre habe ich viel über C#, Git, JavaScript, HTML und CSS gelernt.</p>
-            <p data-i18n="about.paragraph2">Mein Ziel ist es, in die Frontend-Entwicklung einzusteigen und mehr über JavaScript, HTML und CSS zu lernen, um das Web besser zu verstehen. Deshalb lerne ich derzeit, in Vue.js zu entwickeln.</p>
-            <p data-i18n="about.paragraph3">In meiner Freizeit mache ich viel am Computer. Ich spiele gerne Rennspiele, um wettbewerbsfähig zu bleiben, programmiere oder verbringe einfach Zeit mit meinen Freunden. Zusätzlich treibe ich gerne Sport, deshalb bin ich Fussball-Schiedsrichter.</p>
-          </div>
-          <div class="col-2">
-            <div class="about-item skills robinmuff-about-skills">
-              <h1 class="robinmuff-about-skills-title" data-i18n="about.skillsTitle">Skills</h1>
-              <span class='skill'>HTML</span>
-              <span class='skill'>CSS</span>
-              <span class='skill'>JavaScript</span>
-              <span class='skill'>C#</span>
-              <span class='skill'>SQL</span>
-              <span class='skill'>Git</span>
-              <span class='skill'>API</span>
-              <span class='skill'>Markdown</span>
-            </div>
-
-            <div class="about-item languages robinmuff-about-languages">
-              <h1 class="robinmuff-about-languages-title" data-i18n="about.languagesTitle">Sprachen</h1>
-              <div class='language'><p data-i18n="about.german">Deutsch</p><span class='bar'><span style='width: 100%;'></span></span></div>
-              <div class='language'><p data-i18n="about.english">Englisch</p><span class='bar'><span style='width: 85%;'></span></span></div>
-            </div>
-          </div>
-        </section>
-
-        <!--=============== PROJECTS ===============-->
-
-        <section class="content-card projects" id="projects">
-          <h1 class="robinmuff-projects-title" data-i18n="projects.title">Projekte</h1>
-          <div class="col-2 project-list robinmuff-projects">
-            <div class='project-tile'><img src='../assets/image/project-todo-webapp.png' alt='' /><div class='overlay'><div class='project-description'><h3 data-i18n="projects.todo.title">ToDo-Webapp</h3><p data-i18n="projects.todo.description">Eine C#-basierte einfache Webapp zur Verwaltung deiner Aufgaben. Es gibt zwei verschiedene Möglichkeiten, die Aufgaben zu verwalten, beide verwenden eine In-Memory-Datenbank. Um sie zu nutzen, benötigst du etwas wie Postman, da es keine Benutzeroberfläche gibt.</p></div></div></div>
-            <div class='project-tile'><img src='../assets/image/project-crud-operations.png' alt='' /><div class='overlay'><div class='project-description'><h3 data-i18n="projects.crud.title">CRUD-Operations</h3><p data-i18n="projects.crud.description">Ein nuget.org-Paket für CRUD-Operationen. Es ist ein einfaches Paket für CRUD-Operationen. Das C#-Projekt verwaltet eine JSON-Datei und bietet die Möglichkeit, Daten zu erstellen, lesen, aktualisieren und löschen.</p></div></div></div>
-            <div class='project-tile'><img src='../assets/image/project-robinmuff.me.png' alt='' /><div class='overlay'><div class='project-description'><h3 data-i18n="projects.robinmuff.title">robinmuff.me</h3><p data-i18n="projects.robinmuff.description">Diese Website ist eine einfache Portfolio-Website. Es ist eine statische Website mit ein wenig JavaScript. Zusätzlich basieren die Daten auf dem Webserver und werden via JavaScript geladen.</p></div></div></div>
-            <div class='project-tile'><img src='../assets/image/project-robinmuff-school.png' alt='' /><div class='overlay'><div class='project-description'><h3 data-i18n="projects.school.title">robinmuff-school</h3><p data-i18n="projects.school.description">Auf dieser Seite findest du alle meine Schulprojekte. Es ist ein Archiv für jedes Projekt, das ich in der Schule gemacht habe.</p></div></div></div>
-          </div>
-          <a class="robinmuff-projects-more" data-i18n="projects.more" href="https://github.com/robinmuff">mehr sehen...</a>
-        </section>
-
-        <!--=============== EXPERIENCE ===============-->
-
-        <section class="content-card experience" id="experience">
-          <h1 class="robinmuff-experience-title" data-i18n="experience.title">Erfahrung</h1>
-          <div class="timeline">
-            <div class="timeline-items robinmuff-experience">
-              <div class='timeline-item'><div class='timeline-date' data-i18n="experience.job1.date">Dez. 2024 - jetzt</div><div class='timeline-content'><h3 data-i18n="experience.job1.title">Softwareentwickler</h3><p data-i18n="experience.job1.description">Softwareentwickler bei xappido AG. Entwicklung von Software für Kunden der xappido AG.</p></div></div>
-              <div class='timeline-item'><div class='timeline-date' data-i18n="experience.job2.date">Aug. 2022 - Nov. 2024</div><div class='timeline-content'><h3 data-i18n="experience.job2.title">Prozess- und Systemmanager</h3><p data-i18n="experience.job2.description">Prozess- und Systemmanager bei Schindler Aufzüge AG. Verantwortlich für die Entwicklung und Wartung der internen Anwendungen.</p></div></div>
-              <div class='timeline-item'><div class='timeline-date' data-i18n="experience.job3.date">Aug. 2018 - Jul. 2022</div><div class='timeline-content'><h3 data-i18n="experience.job3.title">Lehre</h3><p data-i18n="experience.job3.description">Lehre als Informatiker EFZ mit Fachrichtung Applikationsentwicklung bei Schindler Aufzüge AG</p></div></div>
-              <div class='timeline-item'><div class='timeline-date' data-i18n="experience.job4.date">Aug. 2009 - Jul. 2018</div><div class='timeline-content'><h3 data-i18n="experience.job4.title">Schule</h3><p data-i18n="experience.job4.description">Primarschule in Eich, Sekundarschule in Sempach</p></div></div>
-            </div>
-          </div>
-        </section>
-
-        <!--=============== CONTACT ===============-->
-
-        <section class="content-card contact" id="contact">
-          <h1 class="robinmuff-contact-title" data-i18n="contact.title">Kontakt</h1>
-          <form class="form" id="form" action="https://dashboard.murikual.com/api/forms/robinmuff/submit" method="post">
-            <div class="input-box">
-              <input type="text" class="text-input" name="name" placeholder="Name" data-i18n-placeholder="contact.name" />
-            </div>
-            <div class="input-box">
-              <input type="email" class="text-input" name="email" id="email" placeholder="Email" data-i18n-placeholder="contact.email" />
-            </div>
-            <div class="input-box">
-              <input type="subject" class="text-input" name="subject" id="subject" placeholder="Betreff" data-i18n-placeholder="contact.subject" />
-            </div>
-            <div class="input-box">
-              <textarea name="text" class="message" placeholder="Nachricht..." data-i18n-placeholder="contact.message"></textarea>
-            </div>
-            <div class="input-box">
-              <input type="submit" class="submit-btn" id="submit" value="Absenden" data-i18n-value="contact.submit" />
-            </div>
-          </form>
-        </section>
-      </div>
+      </nav>
+      <button class="menu-btn" id="menu-btn" aria-label="Menü" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     </div>
-  </div>
+  </header>
 
-  <script src="../assets/js/translations.js"></script>
-  <script src="../assets/js/i18n.js"></script>
-  <script src="../assets/js/blur.js"></script>
+  <main>
+    <!--=============== HERO ===============-->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="photo-wrap">
+          <img class="photo" src="../assets/image/Me.jpg" alt="Robin Muff">
+        </div>
+        <h1>Robin Muff</h1>
+        <p class="hero-role">Software Engineer C#/.NET</p>
+        <p class="tagline">Ich entwickle Webapplikationen und APIs mit C# und .NET, mit Fokus auf verständlichen, wartbaren Code.</p>
+        <div class="hero-actions">
+          <a href="../assets/pdf/cv-de.pdf" class="btn btn-primary" download><i class="fa-solid fa-download"></i> Lebenslauf herunterladen</a>
+          <a href="#contact" class="btn btn-ghost">Kontakt aufnehmen <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-meta">
+          <span><i class="fa-solid fa-location-dot"></i> Region Luzern, Schweiz</span>
+          <div class="socials">
+            <a href="https://github.com/robinmuff" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/robin-muff/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:robin.muff@bluewin.ch" aria-label="E-Mail"><i class="fa-regular fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--=============== ABOUT ===============-->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Über mich</p>
+          <h2>Software, die im Alltag funktioniert.</h2>
+        </div>
+        <div class="about-text reveal">
+            <p>Ich bin Software Engineer aus der Region Luzern. Ich entwickle Webapplikationen und APIs mit C# und ASP.NET Core und arbeite mit MS SQL Server, PostgreSQL, Docker und Linux.</p>
+            <p>Mein Handwerk habe ich in sechs Jahren klassischer C#-Entwicklung gelernt. Heute setze ich auch KI-Werkzeuge gezielt ein, von der Code-Assistenz bis zum Agentic Coding. Review und Verantwortung für den Code bleiben dabei bei mir.</p>
+            <p>Als ausgebildeter Berufsbildner betreue ich Lernende. Code Reviews und das Erklären technischer Entscheide gehören damit zu meinem Alltag. In meiner Freizeit begeistere ich mich für Motorsport, Fussball (als Schiedsrichter) und Technik.</p>
+        </div>
+      </div>
+    </section>
+
+    <!--=============== EXPERIENCE ===============-->
+    <section id="experience" class="section section-tint">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Erfahrung</p>
+          <h2>Wo ich gearbeitet habe.</h2>
+        </div>
+        <div class="jobs">
+          <article class="job reveal">
+            <div class="job-head">
+              <div><h3>Software Developer</h3><p class="org">Xappido AG, Sursee</p></div>
+              <span class="date">seit 12/2024</span>
+            </div>
+            <ul><li>Webapplikationen mit C# und ASP.NET Core</li><li>Konzeption und Umsetzung von Web-APIs und Schnittstellen</li><li>Datenmodellierung mit MS SQL Server und PostgreSQL</li><li>Docker-Container auf Linux, CI/CD-Pipelines</li><li>KI-gestützte Entwicklung: Code-Assistenz und Agentic Coding</li><li>Betreuung von Lernenden</li></ul>
+          </article>
+          <article class="job reveal">
+            <div class="job-head">
+              <div><h3>Processes &amp; Systems Manager</h3><p class="org">Schindler Aufzüge AG, Ebikon</p></div>
+              <span class="date">08/2022 – 11/2024</span>
+            </div>
+            <ul><li>Weiterentwicklung interner Systeme in C# und JavaScript</li><li>Outputmanagement-System zur automatisierten Erstellung von Verkaufsdokumenten</li><li>Automatisierte Testumgebungen für Einzel- und Massentests</li><li>Betreuung von Lernenden und jungen Mitarbeitenden</li></ul>
+          </article>
+          <article class="job reveal">
+            <div class="job-head">
+              <div><h3>Lehre Informatiker EFZ Applikationsentwicklung</h3><p class="org">Schindler Aufzüge AG, Ebikon</p></div>
+              <span class="date">08/2018 – 07/2022</span>
+            </div>
+            <ul><li>C#-Desktop-Applikationen</li><li>1st- und 2nd-Level-Support, Hardware-Support</li></ul>
+          </article>
+        </div>
+        <h3 class="sub-head reveal">Aus- und Weiterbildung</h3>
+        <div class="edu-grid">
+          <div class="edu reveal">
+            <div class="edu-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+            <div><span class="date">2026</span><h3>Kursausweis Berufsbildner/in</h3><p>berufsbildner.ch</p></div>
+          </div>
+          <div class="edu reveal">
+            <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div><span class="date">2023 – 2025</span><h3>Berufsmaturität Technik, Architektur und Life Sciences</h3><p>BBZB Luzern · berufsbegleitend</p></div>
+          </div>
+          <div class="edu reveal">
+            <div class="edu-icon"><i class="fa-solid fa-language"></i></div>
+            <div><span class="date">2024</span><h3>Cambridge First Certificate, Grade A</h3><p>Niveau C1</p></div>
+          </div>
+          <div class="edu reveal">
+            <div class="edu-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <div><span class="date">2018 – 2022</span><h3>Informatiker EFZ Applikationsentwicklung</h3><p>BBZW Sursee · Gesamtnote 5.2</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--=============== SKILLS ===============-->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Kenntnisse</p>
+          <h2>Womit ich arbeite.</h2>
+        </div>
+        <div class="skill-grid">
+          <div class="skill-card reveal"><div class="skill-head"><i class="fa-solid fa-code"></i><h3>Sprachen &amp; Frameworks</h3></div><div class="tags"><span class="tag">C#</span><span class="tag">.NET</span><span class="tag">ASP.NET Core</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span><span class="tag">SQL</span></div></div>
+          <div class="skill-card reveal"><div class="skill-head"><i class="fa-solid fa-diagram-project"></i><h3>Architektur &amp; Integration</h3></div><div class="tags"><span class="tag">Web-APIs</span><span class="tag">Schnittstellen</span><span class="tag">Dokumentenerstellung</span></div></div>
+          <div class="skill-card reveal"><div class="skill-head"><i class="fa-solid fa-circle-check"></i><h3>Qualität</h3></div><div class="tags"><span class="tag">Automatisierte Tests</span><span class="tag">Code Reviews</span><span class="tag">Git</span></div></div>
+          <div class="skill-card reveal"><div class="skill-head"><i class="fa-solid fa-database"></i><h3>Datenbanken</h3></div><div class="tags"><span class="tag">MS SQL Server</span><span class="tag">PostgreSQL</span></div></div>
+          <div class="skill-card reveal"><div class="skill-head"><i class="fa-solid fa-server"></i><h3>DevOps</h3></div><div class="tags"><span class="tag">Docker</span><span class="tag">Linux</span><span class="tag">CI/CD</span><span class="tag">Azure (Grundlagen)</span></div></div>
+          <div class="skill-card reveal"><div class="skill-head"><i class="fa-solid fa-screwdriver-wrench"></i><h3>Tools</h3></div><div class="tags"><span class="tag">Visual Studio</span><span class="tag">VS Code</span><span class="tag">.NET CLI</span><span class="tag">KI-Code-Assistenz</span><span class="tag">Agentic Coding</span></div></div>
+        </div>
+        <div class="langs reveal"><h3><i class="fa-solid fa-globe"></i> Sprachen</h3><div class="lang-row"><span>Deutsch</span><span>Muttersprache</span></div><div class="lang-row"><span>Englisch</span><span>C1</span></div></div>
+      </div>
+    </section>
+
+    <!--=============== CONTACT ===============-->
+    <section id="contact" class="section section-tint">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <p class="eyebrow">Kontakt</p>
+            <h2>Ich freue mich auf Ihre Nachricht.</h2>
+            <p>Haben Sie eine Frage oder ein spannendes Angebot? Schreiben Sie mir, ich melde mich gerne bei Ihnen.</p>
+            <a href="mailto:robin.muff@bluewin.ch" class="contact-mail"><i class="fa-regular fa-envelope"></i> robin.muff@bluewin.ch</a>
+          </div>
+          <form class="form" action="https://dashboard.murikual.com/api/forms/robinmuff/submit" method="post">
+            <div class="form-row">
+              <label><span>Name</span><input type="text" name="name" autocomplete="name" required></label>
+              <label><span>E-Mail</span><input type="email" name="email" autocomplete="email" required></label>
+            </div>
+            <label><span>Betreff</span><input type="text" name="subject"></label>
+            <label><span>Nachricht</span><textarea name="text" rows="5" required></textarea></label>
+            <button type="submit" class="btn btn-primary">Nachricht senden <i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Robin Muff</span>
+      <a href="#top">Nach oben <i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/lang.js"></script>
 </body>
 
 </html>
